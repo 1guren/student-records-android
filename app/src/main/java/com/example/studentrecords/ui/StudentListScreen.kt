@@ -21,6 +21,8 @@ fun StudentListScreen(
 ) {
     val students by viewModel.students.collectAsState()
 
+    val search by viewModel.searchText.collectAsState()
+
     Scaffold(
         topBar = { TopAppBar(title = { Text("Student Records") }) },
         floatingActionButton = {
@@ -30,6 +32,14 @@ fun StudentListScreen(
         }
     ) { padding ->
         Column(Modifier.padding(padding).padding(16.dp)) {
+            OutlinedTextField(
+                value = search,
+                onValueChange = { viewModel.searchText.value = it },
+                label = { Text("Search name or course") },
+                singleLine = true,
+                modifier = Modifier.fillMaxWidth()
+            )
+            Spacer(Modifier.height(12.dp))
             LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(students, key = { it.id }) { s ->
                     Card(Modifier.fillMaxWidth().clickable { onStudentClick(s.id) }) {
