@@ -91,13 +91,13 @@ Repository: https://github.com/1guren/student-records-android
 
 ## 7. Team Members and Responsibilities
 
-| Member | Responsibility |
-|---|---|
-| Member 1 | Team Leader, Repository Maintainer, Project Setup, Database, Documentation |
-| Member 2 | Create Student Feature |
-| Member 3 | Read, List, and Search Student Features |
-| Member 4 | Update Student Feature |
-| Member 5 | Delete Confirmation and Application Theme |
+| Member                  | Responsibility |
+|-------------------------|---|
+| Fajardo, Grain Justin   | Team Leader, Repository Maintainer, Project Setup, Database, Documentation |
+| Estores, Katelyn        | Create Student Feature |
+| Evangelista, Wilm Aaros | Read, List, and Search Student Features |
+| Gargarino, Mark Jason   | Update Student Feature |
+| Fabiala, Jhon Michael   | Delete Confirmation and Application Theme |
 
 ## 8. Git Branching and Collaboration Workflow
 
