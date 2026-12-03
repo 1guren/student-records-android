@@ -1,82 +1,130 @@
-
 # Student Records Android Application
 
-A student records management application developed using Kotlin, Jetpack Compose, and Room Database.
+A Student Records Management System developed using Kotlin, Jetpack Compose, and Room Database. This Android application allows users to manage student information through Create, Read, Update, and Delete (CRUD) operations.
 
-## Project Overview
+## 1. Project Overview
 
-The application provides basic student record management through CRUD operations.
+The Student Records Android Application provides a simple way to manage student information. Users can add new student records, view saved records, search for students, update existing information, and delete records.
 
-Users will be able to:
-- Add student records.
-- View the list of students.
-- Search students by name or course.
-- Update student information.
-- Delete student records with confirmation.
+The application stores student information locally using Room Database, which uses SQLite for persistent data storage.
 
-## Technologies Used
+## 2. Features
 
-- Kotlin
-- Android Studio
-- Jetpack Compose
-- Material 3
-- Room Database
-- SQLite
-- Kotlin Symbol Processing (KSP)
-- Git and GitHub
+- **Create:** Add student records with their name, course, and year level.
+- **Read:** Display the list of registered students.
+- **Search:** Search for students using their names or courses.
+- **Update:** Edit existing student information.
+- **Delete:** Remove student records with a confirmation dialog.
+- **Data Persistence:** Retain student records using Room Database.
+- **Input Validation:** Prevent invalid or incomplete student information.
 
-## Student Information
+## 3. Technologies Used
 
-Each student record contains:
-
-| Field | Description |
+| Technology | Purpose |
 |---|---|
-| ID | Automatically generated student ID |
-| Name | Student's full name |
-| Course | Student's degree program |
-| Year Level | Student's current year level |
+| Kotlin | Primary programming language |
+| Android Studio | Development environment |
+| Jetpack Compose | User interface development |
+| Material 3 | UI components and styling |
+| Room Database | Local database management |
+| SQLite | Data storage |
+| Git | Version control |
+| GitHub | Repository hosting and collaboration |
 
-## Database
-
-The application uses Room Database for local data storage.
+## 4. Database Structure
 
 Database name: `student_records.db`
 
-The application inserts five sample student records when the database is created for the first time.
+Table name: `students`
 
-## Project Structure
+| Field | Data Type | Description |
+|---|---|---|
+| id | Integer | Primary key, auto-generated |
+| name | String | Student's full name |
+| course | String | Student's academic program |
+| yearLevel | Integer | Student's current year level |
+
+The application also inserts five sample student records when the database is first created.
+
+## 5. Project Folder Structure
 
 ```text
-com.example.studentrecords/
-├── data/
-│   ├── Student.kt
-│   ├── StudentDao.kt
-│   └── AppDatabase.kt
-├── ui/
-│   ├── AddStudentScreen.kt
-│   ├── DeleteConfirmDialog.kt
-│   ├── EditStudentScreen.kt
-│   ├── StudentListScreen.kt
-│   └── theme/
-├── util/
-│   └── Validation.kt
-├── MainActivity.kt
-└── StudentViewModel.kt
+StudentRecords/
+│
+├── app/
+│   └── src/
+│       └── main/
+│           ├── java/com/example/studentrecords/
+│           │   ├── data/
+│           │   │   ├── Student.kt
+│           │   │   ├── StudentDao.kt
+│           │   │   └── AppDatabase.kt
+│           │   │
+│           │   ├── ui/
+│           │   │   ├── AddStudentScreen.kt
+│           │   │   ├── StudentListScreen.kt
+│           │   │   ├── EditStudentScreen.kt
+│           │   │   ├── DeleteConfirmDialog.kt
+│           │   │   └── theme/
+│           │   │
+│           │   ├── MainActivity.kt
+│           │   └── StudentViewModel.kt
+│           │
+│           └── res/
+│
+├── gradle/
+├── .gitignore
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
 ```
 
-## Team Members
-
-Add the names and assigned responsibilities of all five team members here.
-
-## Installation
+## 6. Installation Instructions
 
 1. Clone the repository.
 2. Open the project in Android Studio.
-3. Allow Gradle to synchronize.
-4. Run the application using an Android emulator or device.
+3. Allow Gradle to sync.
+4. Connect an Android device or start an emulator.
+5. Build and run the application.
 
-## Development
+Repository: https://github.com/1guren/student-records-android
 
-This project uses Git branching and pull requests for team collaboration.
+## 7. Team Members and Responsibilities
 
-Each member works on an assigned feature branch and submits a pull request for review before merging into the main branch.
+| Member | Responsibility |
+|---|---|
+| Member 1 | Team Leader, Repository Maintainer, Project Setup, Database, Documentation |
+| Member 2 | Create Student Feature |
+| Member 3 | Read, List, and Search Student Features |
+| Member 4 | Update Student Feature |
+| Member 5 | Delete Confirmation and Application Theme |
+
+## 8. Git Branching and Collaboration Workflow
+
+The team follows a feature-branch workflow to organize development and collaboration.
+
+Main branch:
+`main`
+
+Feature branches:
+- `feature/setup-docs`
+- `feature/create`
+- `feature/read`
+- `feature/update`
+- `feature/delete`
+
+Each member works on their assigned branch, commits their changes, and submits a Pull Request for review.
+
+Team members review assigned Pull Requests before merging changes into the main branch.
+
+## 9. Project Information
+
+**Project:** Student Records Android Application
+
+**Platform:** Android
+
+**Development Language:** Kotlin
+
+**Database:** Room / SQLite
+
+**Version:** 1.0.0
